@@ -15,5 +15,5 @@ name = "coqui_rfc2217"
 path = "src/lib.rs"
 
 [dependencies]
-coqui-serial = { path = "../coqui-serial", default-features = false }
-coqui-telnet = { path = "../coqui-telnet" }
+coqui-serial = { path = "../coqui-serial", version = "0.1.0", default-features = false }
+coqui-telnet = { path = "../coqui-telnet", version = "0.1.0" }

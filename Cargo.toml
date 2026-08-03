@@ -1,0 +1,19 @@
+[package]
+name = "coqui-rfc2217"
+description = "An RFC 2217 client: a serial console over Telnet, with baud rate, data bits, parity and stop bits negotiated and acknowledged by the access server"
+version = "0.1.0"
+edition = "2024"
+publish = false
+# No `license` field: this crate does not currently ship a LICENSE file, and
+# declaring a licence it does not carry is a claim it cannot support. Restore
+# the field together with the file, never before it.
+readme = "README.md"
+exclude = [".*", "*.local.*"]
+
+[lib]
+name = "coqui_rfc2217"
+path = "src/lib.rs"
+
+[dependencies]
+coqui-serial = { path = "../coqui-serial", default-features = false }
+coqui-telnet = { path = "../coqui-telnet" }
